@@ -39,7 +39,11 @@ The app tells you when a new version is out.
 ## Reporting a problem
 
 Use **Send feedback** at the bottom of any page in the app. It packs the app's log and a summary of
-your setup (no files, no part names, no keys) and opens a short form. Every report gets read.
+your setup (file and folder names removed, no models, no keys) and opens the bug form here under
+**Issues**. You need a free GitHub account, and reports are public so other testers can see what's
+already known. Every report gets read.
+
+Questions and feature ideas go under **Discussions**.
 
 ## Privacy
 
