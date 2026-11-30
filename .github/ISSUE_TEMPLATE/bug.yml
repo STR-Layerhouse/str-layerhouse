@@ -1,0 +1,44 @@
+name: Something's wrong
+description: A bug, a crash, or the app doing something it shouldn't.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. In the app, **Send feedback** (bottom of any page) makes a report
+        zip in your Downloads folder. Drag it into the box at the bottom. It has the app's log with
+        file and folder names removed, and a short summary of your setup. No models, photos or keys.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, and what the app did instead of what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      description: If you know them. "It happens every time I slice a part with supports" helps a lot.
+      placeholder: |
+        1. Open a part
+        2. Press Slice
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the bottom of every page.
+      placeholder: "0.4.6"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Printer and slicer
+      placeholder: "Flashforge AD5M, Flash Studio"
+  - type: textarea
+    id: report
+    attributes:
+      label: Report zip and screenshots
+      description: Drag the STR-Layerhouse-report zip here, plus any screenshots.
