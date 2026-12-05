@@ -23,16 +23,30 @@ post and you'll get a personal code by DM.
 
 ## Requirements
 
-- Windows 10 or 11 (64-bit). A Linux build exists; ask if you want it.
+- Windows 10 or 11 (64-bit), or Linux with Python 3.10 or newer.
 - OrcaSlicer installed (free). The app slices with it even if you print from another slicer.
 - Android 10 or newer for the phone app (optional).
 
 ## Install
 
+**Windows**
+
 1. Download `STR-Layerhouse-Beta-Setup-<version>.exe` from the newest release under **Releases**.
 2. Run it. Windows may show "Windows protected your PC" because the installer isn't signed yet:
    choose **More info**, then **Run anyway**.
 3. Enter your tester code when the app asks.
+
+**Linux**
+
+1. Download `STR-Layerhouse-Linux-Beta-<date>.zip` from the newest release under **Releases**.
+2. Unzip it somewhere it can stay (for example `~/Apps/STR-Layerhouse`).
+3. In a terminal in that folder run `./install.sh`. On Debian, Ubuntu or Mint, if it asks for it,
+   run `sudo apt install python3-venv` and then `./install.sh` again.
+4. Start **STR Layerhouse** from your app menu, or run `./run.sh`. It opens in your browser.
+   `./run.sh stop` stops it.
+5. Enter your tester code when the app asks.
+
+OrcaSlicer is found as a Flatpak, an AppImage in `~/Applications`, or a regular install.
 
 The app tells you when a new version is out.
 
